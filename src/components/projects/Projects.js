@@ -31,7 +31,7 @@ export default function Projects({ innerRef }) {
 
                             <div className={project.code ? Style.links : Style.noLinks}>
                                 <a href={project.code} target="_blank" rel="noopener noreferrer">
-                                    {project.code ? "Code→" : "(Code cannot be shared due to CIR confidentiality)"}
+                                    {project.code ? "Code→" : ""}
                                 </a>
                                 <a href={project.demo} target="_blank" rel="noopener noreferrer">
                                     {project.live ? "Live→" : ""}
